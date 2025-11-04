@@ -1,0 +1,21 @@
+__pycache__/
+.env
+
+.devcontainer/
+
+# Mac
+.DS_Store
+
+# python venv
+etc/
+Include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+
+# chroma_db 이름이 포함한 모든 폴더
+chroma_db*
+
+# .github/instructions
+.github/instructions/
